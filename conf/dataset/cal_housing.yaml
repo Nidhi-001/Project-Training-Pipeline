@@ -1,0 +1,9 @@
+name: cal_housing
+type: regression
+loader:
+  module: sklearn.datasets
+  function: fetch_california_housing
+  params: {}  # Optional params for fetch_california_housing
+target: "target"  # The attribute name in sklearn's Bunch object
+
+

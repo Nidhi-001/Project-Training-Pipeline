@@ -1,0 +1,9 @@
+name: iris
+type: classification
+loader:
+  module: sklearn.datasets
+  function: load_iris
+  params: {}  # Optional params for load_iris
+target: "target"
+
+

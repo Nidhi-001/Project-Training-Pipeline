@@ -1,0 +1,13 @@
+name: LogisticRegression
+module: sklearn.linear_model
+class_classification: LogisticRegression
+params:
+  max_iter: 200
+  random_state: 42
+hyperparams:
+  param_grid:
+    C: [0.01, 0.1, 1, 10]
+    solver: ['liblinear', 'lbfgs']
+    penalty: ['l2']
+cv: 5
+scoring_classification: accuracy

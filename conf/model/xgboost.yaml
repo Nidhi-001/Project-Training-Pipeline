@@ -1,0 +1,19 @@
+name: xgboost
+module: xgboost
+class_classification: XGBClassifier
+class_regression: XGBRegressor
+params:
+  random_state: 42
+  
+  eval_metric: "logloss"
+hyperparams:
+  param_grid:
+    n_estimators: [100, 200, 300]
+    learning_rate: [0.05, 0.1, 0.2]
+    max_depth: [3, 4, 5]
+    reg_alpha: [0, 0.5, 1] #L1 regularisation
+    reg_lambda: [1, 2]  #l2 regularisation
+cv: 5
+scoring_classification: accuracy
+scoring_regression: neg_mean_squared_error
+

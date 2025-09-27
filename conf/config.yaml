@@ -1,0 +1,10 @@
+defaults:
+  - dataset: cal_housing
+  - model: random_forest
+  
+#   - hydra/job_logging: default
+  # - _self_
+
+# hydra:
+#   run:
+#     dir: ./outputs/${now:%Y-%m-%d_%H-%M-%S}

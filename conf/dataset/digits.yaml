@@ -1,0 +1,10 @@
+name: digits
+type: classification
+loader:
+  module: sklearn.datasets
+  function: load_digits
+  params: {}  # Optional params for load_iris
+target: "target"
+
+
+
